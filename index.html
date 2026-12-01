@@ -1,0 +1,1381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rakshitha Vani | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --green: #536c55;
+    --dark: #20231f;
+    --cream: #fbfaf7;
+    --sage: #e9eee6;
+    --muted: #6e746d;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1100px, 90%);
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(251,250,247,0.95);
+    border-bottom: 1px solid #e6e5de;
+}
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-contact {
+    border: 1px solid #c9cec5;
+    padding: 10px 16px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    padding-top: 50px;
+    padding-bottom: 70px;
+}
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+h1, h2 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(48px, 6vw, 75px);
+    margin: 25px 0;
+}
+
+h1 em, h2 em {
+    color: var(--green);
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 480px;
+    font-size: 16px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button-dark {
+    background: var(--dark);
+    color: white;
+}
+
+.button-dark:hover {
+    background: var(--green);
+    transform: translateY(-3px);
+}
+
+.text-link {
+    font-weight: 600;
+    border-bottom: 1px solid #b9c1b6;
+}
+
+.hero-meta {
+    margin-top: 55px;
+    display: flex;
+    gap: 25px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+    background: #7c9b73;
+    border-radius: 50%;
+}
+
+/* HERO ART */
+
+.hero-art {
+    height: 430px;
+    background: var(--sage);
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.art-orbit {
+    position: absolute;
+    border: 1px solid #b6c5b2;
+    border-radius: 50%;
+    width: 350px;
+    height: 350px;
+}
+
+.orbit-two {
+    width: 270px;
+    height: 270px;
+    border-style: dashed;
+}
+
+.art-sun {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    background: #c5d3bf;
+    border-radius: 50%;
+    right: 5%;
+    top: 8%;
+}
+
+.art-card {
+    position: relative;
+    z-index: 2;
+    width: 230px;
+    height: 280px;
+    background: #faf9f4;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transform: rotate(-5deg);
+    box-shadow: 15px 18px 45px #52634c25;
+}
+
+.art-card strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    line-height: 1.1;
+    color: var(--green);
+}
+
+.art-card-top, .art-card-bottom {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.art-spark {
+    position: absolute;
+    color: var(--green);
+    font-size: 30px;
+}
+
+.spark-one {
+    top: 15%;
+    left: 12%;
+}
+
+.spark-two {
+    bottom: 15%;
+    right: 12%;
+}
+
+/* INTRO STRIP */
+
+.intro-strip {
+    background: #e6ebe2;
+    border-block: 1px solid #d9e0d5;
+}
+
+.strip-inner {
+    min-height: 65px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+    padding: 100px 0;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2, .contact-inner h2 {
+    font-size: clamp(38px, 5vw, 55px);
+    margin-top: 15px;
+}
+
+.section-subtitle {
+    color: var(--muted);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.about-lead {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    line-height: 1.4;
+}
+
+.about-copy {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.about-copy p {
+    margin-bottom: 18px;
+}
+
+.about-copy .text-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--dark);
+}
+
+/* SKILLS */
+
+.section-tint {
+    background: #f0f2ed;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.skill-card {
+    background: var(--cream);
+    padding: 25px;
+    border: 1px solid #e8e9e2;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000008;
+}
+
+.skill-number {
+    color: #8b9587;
+    font-size: 12px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.skill-symbol {
+    margin-left: auto;
+    color: var(--green);
+    font-size: 25px;
+}
+
+/* PROJECTS */
+
+.projects-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 25px;
+}
+
+.projects-heading .section-subtitle {
+    max-width: 300px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 25px;
+}
+
+.project-card {
+    background: white;
+    border: 1px solid #e6e5de;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-featured {
+    grid-row: span 2;
+}
+
+.project-visual {
+    height: 220px;
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.project-featured .project-visual {
+    height: 280px;
+}
+
+.visual-mouse {
+    background: #dfe8dc;
+}
+
+.visual-finance {
+    background: #e9e8df;
+}
+
+.visual-event {
+    background: #e8e1d8;
+}
+
+.visual-label {
+    position: absolute;
+    top: 15px;
+    left: 18px;
+    font-size: 10px;
+    color: var(--green);
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.mouse-illustration {
+    width: 100px;
+    height: 155px;
+    border: 2px solid var(--green);
+    border-radius: 60px;
+    background: #f7f7ef;
+    transform: rotate(35deg);
+    position: relative;
+    box-shadow: 18px 18px 0 #a9bca4;
+}
+
+.mouse-illustration span {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    height: 50px;
+    border-left: 2px solid var(--green);
+}
+
+.mouse-illustration i {
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    height: 22px;
+    border-left: 2px solid var(--green);
+}
+
+.finance-ui {
+    width: 75%;
+    background: #fbfaf5;
+    padding: 22px;
+    box-shadow: 12px 12px 0 #d0d0c4;
+}
+
+.finance-title {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.finance-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    margin: 10px 0 20px;
+}
+
+.finance-bars {
+    height: 50px;
+    display: flex;
+    align-items: end;
+    gap: 8px;
+}
+
+.finance-bars i {
+    flex: 1;
+    background: #84977b;
+    height: 45%;
+}
+
+.finance-bars i:nth-child(2) { height: 80%; }
+.finance-bars i:nth-child(3) { height: 60%; }
+.finance-bars i:nth-child(4) { height: 95%; }
+.finance-bars i:nth-child(5) { height: 55%; }
+.finance-bars i:nth-child(6) { height: 75%; }
+.finance-bars i:nth-child(7) { height: 40%; }
+
+.event-poster {
+    background: #a8b39d;
+    width: 180px;
+    height: 135px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-4deg);
+    box-shadow: 12px 12px 0 #d0c4b5;
+}
+
+.event-poster span {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.event-poster strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+
+.event-poster small {
+    font-size: 7px;
+}
+
+.project-info {
+    padding: 23px;
+}
+
+.project-topline {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #849080;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.project-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.project-info p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 15px;
+}
+
+.tags span {
+    background: #eef1eb;
+    color: var(--green);
+    font-size: 10px;
+    padding: 5px 9px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 700;
+    border-bottom: 1px solid #aeb9aa;
+}
+
+.project-note {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 18px;
+}
+
+/* EDUCATION */
+
+.education-layout {
+    max-width: 900px;
+}
+
+.education-card {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    padding: 28px 0;
+    border-block: 1px solid #dce1d8;
+}
+
+.education-date {
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.education-card h3, .achievement-row h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.education-field {
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.education-highlight {
+    display: inline-block;
+    margin-top: 12px;
+    background: #e3eae0;
+    color: var(--green);
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.achievement-row {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    padding: 22px 0;
+    border-bottom: 1px solid #dce1d8;
+}
+
+.achievement-icon {
+    color: var(--green);
+    font-size: 20px;
+}
+
+.achievement-row h3 {
+    font-size: 18px;
+}
+
+.achievement-row p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: #344b3a;
+    color: #f8f8f1;
+    padding: 100px 0;
+}
+
+.contact-inner .eyebrow {
+    color: #c3d2bd;
+}
+
+.contact-inner h2 {
+    font-size: clamp(50px, 7vw, 80px);
+    margin: 25px 0;
+}
+
+.contact-inner h2 em {
+    color: #c3d2bd;
+}
+
+.contact-inner > p:not(.eyebrow) {
+    color: #d3ddd0;
+}
+
+.button-light {
+    background: #f7f7ef;
+    color: #263528;
+    margin-top: 30px;
+}
+
+.button-light:hover {
+    background: #dbe6d7;
+    transform: translateY(-3px);
+}
+
+.social-links {
+    display: flex;
+    gap: 30px;
+    margin-top: 60px;
+    font-size: 13px;
+}
+
+.social-links a {
+    border-bottom: 1px solid #8c9c8b;
+    padding-bottom: 5px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #293b2e;
+    color: #d6dfd3;
+    font-size: 12px;
+}
+
+.footer-inner {
+    min-height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 760px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 65px;
+    }
+
+    .hero-art {
+        height: 350px;
+    }
+
+    .hero-meta {
+        flex-wrap: wrap;
+        margin-top: 35px;
+    }
+
+    .strip-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        padding: 15px 0;
+        font-size: 9px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-heading {
+        display: block;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-featured {
+        grid-row: auto;
+    }
+
+    .education-card,
+    .achievement-row {
+        grid-template-columns: 90px 1fr;
+        gap: 10px;
+    }
+
+    .section {
+        padding: 75px 0;
+    }
+
+    .footer-inner {
+        flex-wrap: wrap;
+        padding: 18px 0;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header>
+    <nav class="container">
+
+        <a href="#home" class="logo">RV<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Let's connect ↗</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+<!-- HOME -->
+<section class="hero container" id="home">
+
+    <div>
+
+        <p class="eyebrow">HELLO, I'M RAKSHITHA</p>
+
+        <h1>
+            Curious mind.<br>
+            <em>Creative</em> problem solver.
+        </h1>
+
+        <p class="hero-description">
+            I'm an Information Science and Engineering student
+            who enjoys learning, building useful things, and
+            turning ideas into working solutions.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="#projects" class="button button-dark">
+                Explore my work ↗
+            </a>
+
+            <a href="#contact" class="text-link">
+                Get in touch →
+            </a>
+
+        </div>
+
+        <div class="hero-meta">
+            <span><i class="status-dot"></i> Open to learning & opportunities</span>
+            <span>Bengaluru, India</span>
+        </div>
+
+    </div>
+
+
+    <div class="hero-art">
+
+        <div class="art-orbit"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"></div>
+
+        <div class="art-card">
+
+            <span class="art-card-top">A LITTLE ABOUT ME</span>
+
+            <strong>
+                Learn.<br>
+                Build.<br>
+                Grow.
+            </strong>
+
+            <span class="art-card-bottom">
+                Information Science & Engineering
+            </span>
+
+        </div>
+
+        <span class="art-spark spark-one">✳</span>
+        <span class="art-spark spark-two">✦</span>
+
+    </div>
+
+</section>
+
+
+<!-- INTRO STRIP -->
+<section class="intro-strip">
+
+    <div class="container strip-inner">
+        <span>DESIGNING WITH PURPOSE</span>
+        <b>✳</b>
+        <span>LEARNING EVERY DAY</span>
+        <b>✳</b>
+        <span>BUILDING WITH CURIOSITY</span>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section container" id="about">
+
+    <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT ME</p>
+        <h2>A little introduction.</h2>
+    </div>
+
+    <div class="about-grid">
+
+        <p class="about-lead">
+            I'm an aspiring software engineer with a strong
+            interest in technology and continuous learning.
+        </p>
+
+        <div class="about-copy">
+
+            <p>
+                I'm pursuing a B.E. in Information Science and
+                Engineering at Sambhram Institute of Technology,
+                Bengaluru. I enjoy exploring new technologies,
+                understanding how things work, and collaborating
+                on projects that solve practical problems.
+            </p>
+
+            <p>
+                I value patience, thoughtful communication, and
+                being a good listener. I'm currently strengthening
+                my development skills and preparing to take the
+                next step in my software career.
+            </p>
+
+            <a href="#contact" class="text-link">
+                Let's connect →
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section class="section section-tint" id="skills">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p class="eyebrow">02 / WHAT I WORK WITH</p>
+
+            <h2>Skills & technologies.</h2>
+
+            <p class="section-subtitle">
+                Tools and concepts I've learned through coursework,
+                practice, and projects.
+            </p>
+
+        </div>
+
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+                <span class="skill-number">01</span>
+                <div>
+                    <h3>Programming</h3>
+                    <p>Java · JavaScript</p>
+                </div>
+                <span class="skill-symbol">⌘</span>
+            </article>
+
+            <article class="skill-card">
+                <span class="skill-number">02</span>
+                <div>
+                    <h3>Web development</h3>
+                    <p>HTML · CSS · React basics</p>
+                </div>
+                <span class="skill-symbol">⌁</span>
+            </article>
+
+            <article class="skill-card">
+                <span class="skill-number">03</span>
+                <div>
+                    <h3>Database</h3>
+                    <p>SQL · Firebase · MongoDB basics</p>
+                </div>
+                <span class="skill-symbol">▤</span>
+            </article>
+
+            <article class="skill-card">
+                <span class="skill-number">04</span>
+                <div>
+                    <h3>Tools & platforms</h3>
+                    <p>Git · GitHub · VS Code · Microsoft Azure fundamentals</p>
+                </div>
+                <span class="skill-symbol">✳</span>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section class="section container" id="projects">
+
+    <div class="section-heading projects-heading">
+
+        <div>
+            <p class="eyebrow">03 / SELECTED WORK</p>
+            <h2>Things I've built.</h2>
+        </div>
+
+        <p class="section-subtitle">
+            A selection of academic and personal projects
+            I've contributed to.
+        </p>
+
+    </div>
+
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+
+        <article class="project-card project-featured">
+
+            <div class="project-visual visual-mouse">
+
+                <span class="visual-label">01 — AI / COMPUTER VISION</span>
+
+                <div class="mouse-illustration">
+                    <span></span>
+                    <i></i>
+                </div>
+
+            </div>
+
+            <div class="project-info">
+
+                <div class="project-topline">
+                    <span>MAJOR PROJECT</span>
+                    <span>2026</span>
+                </div>
+
+                <h3>Gesture Controlled Virtual Mouse</h3>
+
+                <p>
+                    A computer interaction system that uses hand
+                    gestures and voice commands to control cursor
+                    movement and common desktop actions.
+                </p>
+
+                <div class="tags">
+                    <span>Python</span>
+                    <span>OpenCV</span>
+                    <span>MediaPipe</span>
+                    <span>Speech Recognition</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 2 -->
+
+        <article class="project-card">
+
+            <div class="project-visual visual-finance">
+
+                <span class="visual-label">02 — WEB DEVELOPMENT</span>
+
+                <div class="finance-ui">
+
+                    <div class="finance-title">Monthly overview</div>
+
+                    <div class="finance-amount">₹ 24,500</div>
+
+                    <div class="finance-bars">
+                        <i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="project-info">
+
+                <div class="project-topline">
+                    <span>MINI PROJECT</span>
+                    <span>2025</span>
+                </div>
+
+                <h3>Personal Finance Tracker</h3>
+
+                <p>
+                    A web app to record expenses, view spending
+                    summaries, and understand personal finances
+                    through charts.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Firebase</span>
+                </div>
+
+            </div>
+
+        </article>
+
+
+        <!-- PROJECT 3 -->
+
+        <article class="project-card">
+
+            <div class="project-visual visual-event">
+
+                <span class="visual-label">03 — FULL-STACK WEB</span>
+
+                <div class="event-poster">
+                    <span>MAKE IT</span>
+                    <strong>HAPPEN.</strong>
+                    <small>PLAN · CREATE · CELEBRATE</small>
+                </div>
+
+            </div>
+
+            <div class="project-info">
+
+                <div class="project-topline">
+                    <span>WEB PROJECT</span>
+                    <span>2025</span>
+                </div>
+
+                <h3>Eventify</h3>
+
+                <p>
+                    An event-focused web application developed
+                    with a modern frontend and backend stack.
+                </p>
+
+                <div class="tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>Express</span>
+                    <span>MongoDB</span>
+                </div>
+
+                <a class="project-link"
+                href="https://eventify-frontend-j9mg.onrender.com/"
+                target="_blank" rel="noopener noreferrer">
+                    View project ↗
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <p class="project-note">
+        Add GitHub repository links and screenshots when ready.
+    </p>
+
+</section>
+
+
+<!-- EDUCATION -->
+<section class="section section-tint" id="education">
+
+    <div class="container education-layout">
+
+        <div class="section-heading">
+            <p class="eyebrow">04 / EDUCATION</p>
+            <h2>My learning journey.</h2>
+        </div>
+
+        <div class="education-card">
+
+            <div class="education-date">2023 — 2027</div>
+
+            <div>
+                <h3>Bachelor of Engineering</h3>
+
+                <p class="education-field">
+                    Information Science and Engineering
+                </p>
+
+                <p>Sambhram Institute of Technology, Bengaluru</p>
+
+                <span class="education-highlight">
+                    CGPA: 9.07 (through 6th semester)
+                </span>
+            </div>
+
+        </div>
+
+
+        <div class="achievement-row">
+
+            <span class="achievement-icon">✦</span>
+
+            <div>
+                <h3>Academic achievement</h3>
+                <p>
+                    Recognised with a topper certificate
+                    during the second year.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="achievement-row">
+
+            <span class="achievement-icon">✦</span>
+
+            <div>
+                <h3>Project recognition</h3>
+                <p>
+                    Won first prize for the Personal Finance
+                    Tracker poster presentation.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="achievement-row">
+
+            <span class="achievement-icon">✦</span>
+
+            <div>
+                <h3>Training & certification</h3>
+                <p>
+                    Completed Microsoft Azure AI learning
+                    activities through ICT Academy.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+
+    <div class="container contact-inner">
+
+        <p class="eyebrow">05 / CONTACT</p>
+
+        <h2>
+            Have an idea?<br>
+            <em>Let's talk.</em>
+        </h2>
+
+        <p>
+            I'm always happy to connect, learn,
+            and explore opportunities.
+        </p>
+
+        <a class="button button-light"
+        href="mailto:your.email@example.com">
+            Say hello ↗
+        </a>
+
+        <div class="social-links">
+
+            <a href="https://github.com/Rakshitha-Vani"
+            target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/rakshithavani/"
+            target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container footer-inner">
+
+        <span>
+            © <span id="year"></span> Rakshitha Vani D T
+        </span>
+
+        <a href="#home">Back to top ↑</a>
+
+        <span>Made with curiosity & code.</span>
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+const menuToggle = document.getElementById("menuToggle");
+
+const navLinks = document.getElementById("navLinks");
+
+
+menuToggle.addEventListener("click", function() {
+
+    const isOpen = navLinks.classList.toggle("open");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+
+});
+
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.textContent = "☰";
+
+    });
+
+});
+
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
